@@ -1,0 +1,17 @@
+# Binaries
+jupri
+dist/
+bin/
+
+# Generated reports
+ropa-report.md
+ropa-report.json
+
+# Raw official PDFs (tracked via sources/manifest.yaml SHA-256)
+sources/pdf/
+
+# OS / Editor
+.vscode/
+
+# go
+vendor/
