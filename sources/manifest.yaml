@@ -1,0 +1,133 @@
+# Registri sumber hukum resmi untuk jupri (Juru Privasi)
+# Registry of official legal sources for jupri (Juru Privasi)
+#
+# Catatan / Note:
+#   - PDF mentah disimpan secara lokal di `sources/pdf/` (di-gitignore) dan
+#     diverifikasi melalui checksum SHA-256.
+#   - Jangan menimpa `sources/parsed/` dengan `scripts/parse_laws.py` kecuali
+#     ingin mengekstrak ulang dari PDF mentah.
+
+schema_version: "2"
+
+sources:
+  - id: "uu-27-2022"
+    title: "Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi"
+    short_title: "UU PDP"
+    type: "UU"
+    number: "27"
+    year: 2022
+    status: "active"
+    priority: 1
+    enacted_date: "2022-10-17"
+    effective_date: "2022-10-17"
+    full_enforcement_note: "Masa transisi 2 tahun berakhir 17 Oktober 2024 (Pasal 74)."
+    pdf_path: "sources/pdf/uu-pdp-no-27-tahun-2022.pdf"
+    pages: 50
+    sha256: "ed952dea04b87d14ecf037f9f324a65d50b396ddd34fc28ddf9ff014391971f6"
+    total_pasal: 76
+    reviewed: true
+    reviewed_date: "2026-12-27"
+    parsed_files:
+      - path: "sources/parsed/1-uu-27-2022.md"
+        pasal_range: "1-76"
+        pasal_count: 76
+        sha256: "f34fc4012e85871fa62a120249004803280f585e1f0116362b54d1e776d07737"
+    penjelasan_files:
+      - path: "sources/parsed/penjelasan-uu-27-2022.md"
+        pasal_range: "1-76"
+        pasal_count: 76
+        sha256: "df5d47a21ca939bede9c4a019cb2e72bf84675cf8fb1175aaab3596b0aabe845"
+    notes: "Undang-undang payung utama untuk pelindungan data pribadi di Indonesia."
+
+  - id: "pp-33-2026"
+    title: "Peraturan Pemerintah Nomor 33 Tahun 2026 tentang Peraturan Pelaksanaan Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi"
+    short_title: "PP Pelaksanaan UU PDP"
+    type: "PP"
+    number: "33"
+    year: 2026
+    status: "pending_full_enforcement"
+    priority: 2
+    implements: "uu-27-2022"
+    enacted_date: "2026-07-16"
+    effective_date: "2027-01-16"
+    full_enforcement_note: "Masa transisi 6 bulan sejak diundangkan 16 Juli 2026; berlaku penuh 16 Januari 2027."
+    pdf_path: "sources/pdf/pp-perlindungan-data-pribadi-no-33-tahun-2026.pdf"
+    pages: 120
+    sha256: "fa8881965caca60df18a1c6eaf4402a3c2fc9110b7654456551a607ba248f03b"
+    total_pasal: 225
+    reviewed: true
+    reviewed_date: "2026-12-27"
+    parsed_files:
+      - path: "sources/parsed/2-pp-33-2026-part-1.md"
+        pasal_range: "1-53"
+        pasal_count: 53
+        sha256: "c2425e743b99be2ea0eb295d763d9205867f785b0e25c644d89785a0b4fcdb04"
+      - path: "sources/parsed/2-pp-33-2026-part-2.md"
+        pasal_range: "54-123"
+        pasal_count: 70
+        sha256: "a7cb246caca137a4794e0a32180bb46cd0c18774820e0e09bc2fcf0dc6ad6775"
+      - path: "sources/parsed/2-pp-33-2026-part-3.md"
+        pasal_range: "124-174"
+        pasal_count: 51
+        sha256: "7e9979e0b62de6602b6a1c4516d14e3592d4c2550bcc558865e66aea93f130d9"
+      - path: "sources/parsed/2-pp-33-2026-part-4.md"
+        pasal_range: "175-225"
+        pasal_count: 51
+        sha256: "d73ea1c088b75335a0cb7a1b97172de72374ec221558fb96864d9cefc47ade3d"
+    notes: "Peraturan pelaksana resmi UU PDP (DPO/PPDP, DPIA, transfer lintas negara, sanksi administratif)."
+
+  - id: "pp-71-2019"
+    title: "Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik"
+    short_title: "PP PSTE / PSE"
+    type: "PP"
+    number: "71"
+    year: 2019
+    status: "active_complementary"
+    priority: 3
+    enacted_date: "2019-10-10"
+    effective_date: "2019-10-10"
+    pdf_path: "sources/pdf/pp-pse-no-71-tahun-2019.pdf"
+    pages: 90
+    sha256: "0c454f81e36883d1a2c004247523baaa9f0d121eb60c8b42309cd3487f0ae6a8"
+    total_pasal: 104
+    reviewed: true
+    reviewed_date: "2026-12-27"
+    parsed_files:
+      - path: "sources/parsed/3-pp-71-2019-part-1.md"
+        pasal_range: "1-48"
+        pasal_count: 48
+        sha256: "0bd85de69756b2e2364d6e2b6f61da5661905ff326bdb8ad1c8c7753e4854756"
+      - path: "sources/parsed/3-pp-71-2019-part-2.md"
+        pasal_range: "49-104"
+        pasal_count: 56
+        sha256: "71ad1dae05e215aaca8a4c05197e84b70780e8152e86b6e2213a229883c5132e"
+    penjelasan_files:
+      - path: "sources/parsed/penjelasan-pp-71-2019.md"
+        pasal_range: "1-104"
+        pasal_count: 104
+        sha256: "04c066c3ee77879f4f74f6e769ef5336b5a0d303bc4a4eea3f1f995cedc4e481"
+    notes: "Pelengkap terkait pendaftaran PSE, klasifikasi sistem elektronik, dan tata kelola data elektronik. Perlu diverifikasi bila ada ketentuan yang tumpang tindih dengan UU 27/2022 dan PP 33/2026."
+
+  - id: "permenkominfo-20-2016"
+    title: "Peraturan Menteri Komunikasi dan Informatika Nomor 20 Tahun 2016 tentang Perlindungan Data Pribadi dalam Sistem Elektronik"
+    short_title: "Permenkominfo 20/2016"
+    type: "Permen"
+    number: "20"
+    year: 2016
+    status: "legacy_reference"
+    priority: 4
+    enacted_date: "2016-12-01"
+    effective_date: "2016-12-01"
+    superseded_note: "Digantikan secara hierarki oleh UU 27/2022 dan PP 33/2026 untuk ketentuan yang bertentangan (lihat Pasal 75 UU 27/2022)."
+    pdf_path: "sources/pdf/permenkominfo-perlindungan-data-pribadi-no-20-tahun-2016.pdf"
+    pages: 24
+    sha256: "e567815fc2dd76cef583ef2955847a043d5bc6b86de2058b0260d0de0a156f97"
+    total_pasal: 39
+    reviewed: true
+    reviewed_date: "2026-12-27"
+    parsed_files:
+      - path: "sources/parsed/4-permenkominfo-20-2016.md"
+        pasal_range: "1-39"
+        pasal_count: 39
+        sha256: "85df5d6b8c40b1c45a41c7e9dd7e4be2cc4615559d196c995a2849cd3ddc6ca6"
+    notes: "Referensi historis/pelengkap teknis; selalu utamakan UU 27/2022 dan PP 33/2026 bila terdapat perbedaan."
