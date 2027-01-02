@@ -202,7 +202,7 @@ Controllers must establish a **Retention Policy document** covering at least: de
 
 - **Administrative sanctions** (`uu-27-2022#pasal-57`; `pp-33-2026#pasal-184..186`):
   - Written warning, temporary suspension of processing, deletion/destruction, and/or fine **up to 2% of annual revenue** (can be combined, with or without prior warning).
-- **Criminal penalties** (`uu-27-2022#pasal-65..70`):
+- **Criminal penalties** (`uu-27-2022#pasal-67..70`):
   - Unlawful acquisition/use of another's personal data: up to 5 years prison and/or Rp 5B fine.
   - Unlawful disclosure: up to 4 years prison and/or Rp 4B fine.
   - Falsification of personal data: up to 6 years prison and/or Rp 6B fine.
